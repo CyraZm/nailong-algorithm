@@ -1,0 +1,50 @@
+[
+  {
+    "name": "vivid",
+    "bandPixels": 517,
+    "bandMeanAbsoluteRGBChange": 8.845,
+    "endpointMoved": 40819,
+    "endpointChangedRGB": 40719,
+    "locked": 0
+  },
+  {
+    "name": "natural",
+    "bandPixels": 517,
+    "bandMeanAbsoluteRGBChange": 4.242,
+    "endpointMoved": 22486,
+    "endpointChangedRGB": 22446,
+    "locked": 0
+  },
+  {
+    "name": "faint",
+    "bandPixels": 517,
+    "bandMeanAbsoluteRGBChange": 0.925,
+    "endpointMoved": 6754,
+    "endpointChangedRGB": 6747,
+    "locked": 0
+  },
+  {
+    "name": "scenic",
+    "bandPixels": 517,
+    "bandMeanAbsoluteRGBChange": 4.791,
+    "endpointMoved": 35802,
+    "endpointChangedRGB": 35634,
+    "locked": 0
+  },
+  {
+    "name": "full",
+    "bandPixels": 517,
+    "bandMeanAbsoluteRGBChange": 48.458,
+    "endpointMoved": 65513,
+    "endpointChangedRGB": 65509,
+    "locked": 0
+  },
+  {
+    "name": "bust",
+    "bandPixels": 517,
+    "bandMeanAbsoluteRGBChange": 40.3,
+    "endpointMoved": 65493,
+    "endpointChangedRGB": 65491,
+    "locked": 0
+  }
+]

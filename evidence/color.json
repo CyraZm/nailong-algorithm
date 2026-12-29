@@ -1,0 +1,33 @@
+{
+  "sample": "雪山草甸",
+  "quality": "fine",
+  "n": 256,
+  "blue": "B - R >= 30 and B - G > 10",
+  "shoulderChest": {
+    "rows": [
+      65,
+      147
+    ],
+    "mask": "raw > 0.5",
+    "cells": 9779,
+    "input": 1297,
+    "previous": 1975,
+    "current": 276
+  },
+  "ground": {
+    "cols": [
+      70,
+      122
+    ],
+    "rows": [
+      233,
+      240
+    ],
+    "cells": 424,
+    "previousBlue": 361,
+    "currentBlue": 0,
+    "currentWhite": 424
+  },
+  "feetIntact": true,
+  "result": "PASS"
+}

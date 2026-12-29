@@ -1,0 +1,263 @@
+{
+  "name": "奶龙算法",
+  "version": "4.0.1",
+  "language": "zh-CN",
+  "date": "2026-12-28",
+  "oneLine": "局部浮现突出上半身五官与双手，完全重排默认使用全身目标。每个采样像素在每个未编码帧中恰好出现一次。",
+  "readFirst": [
+    "README.md",
+    "项目说明清单.md",
+    "docs/视频制作交接.md"
+  ],
+  "entry": {
+    "offline": "奶龙算法.html",
+    "video": "tools/奶龙算法-视频导出版.html",
+    "kernel": "奶龙算法.js",
+    "source": "src/pixels.js",
+    "controller": "src/app.js",
+    "encoder": "src/export.js",
+    "layout": "src/layout.html",
+    "css": "src/style.css",
+    "targetAsset": "assets/nailong.jpg",
+    "sampleAtlas": "assets/atlas.jpg",
+    "bodyAsset": "assets/character.jpg",
+    "archive": "archive/v3/奶龙算法.html"
+  },
+  "runtime": {
+    "browser": "支持 Canvas 2D 与 Web Worker 的现代浏览器。MP4 需要 WebCodecs 的 H.264 编码器",
+    "node": ">=18",
+    "defaultRuntimeNetwork": false
+  },
+  "default": {
+    "sample": "银杏大道",
+    "fixture": "natural",
+    "motion": "particles",
+    "n": 256,
+    "seconds": 4,
+    "bounce": false,
+    "quality": "standard",
+    "manualRunButton": true,
+    "mode": "local",
+    "adaptive": true,
+    "fullTarget": "body",
+    "fullAutoFit": true
+  },
+  "samples": [
+    "银杏大道",
+    "向日葵田",
+    "海滨栈道",
+    "雪山草甸",
+    "香蕉"
+  ],
+  "features": {
+    "manualRunAndAutoPlay": true,
+    "bidirectionalAutoFit": true,
+    "sideBySidePixelTracker": {
+      "shortcut": "P",
+      "loupeGrid": "11x11",
+      "arrowKeyNudge": true,
+      "hoverFollowToggle": true
+    },
+    "identicalSamplesKeepPositions": true,
+    "fullTargets": [
+      "body",
+      "bust"
+    ],
+    "adaptiveLocalWeights": true,
+    "particleSimulation": true,
+    "optimalMaxSide": 24,
+    "adaptiveBodyColors": true,
+    "fullBodyShadowRemoval": true
+  },
+  "kernel": {
+    "call": "createPixelShift(sourceRGBA, targetRGBA, n, options)",
+    "modeIfOptionsOmitted": "full",
+    "destination": "destination[sourceIndex] = destinationIndex",
+    "frame": "frame(progress, style).slice()",
+    "input": "row-major RGBA8 after framing and resampling, width = height = n, origin top left, zero-based",
+    "invariant": "Each sampled source index appears once per unencoded frame with its original RGBA.",
+    "grids": [
+      24,
+      64,
+      96,
+      128,
+      160,
+      256,
+      384
+    ],
+    "qualities": [
+      "fast",
+      "standard",
+      "fine",
+      "optimal"
+    ],
+    "motions": [
+      "particles",
+      "emerge",
+      "flow",
+      "burst",
+      "line"
+    ],
+    "motionIfOmitted": "emerge"
+  },
+  "options": {
+    "vivid": {
+      "proximity": 10,
+      "detail": 96,
+      "preserve": 42,
+      "shape": "auto",
+      "adaptive": true,
+      "mode": "local",
+      "nailong": true,
+      "strokes": [],
+      "quality": "standard"
+    },
+    "natural": {
+      "proximity": 26,
+      "detail": 90,
+      "preserve": 70,
+      "shape": "auto",
+      "adaptive": true,
+      "mode": "local",
+      "nailong": true,
+      "strokes": [],
+      "quality": "standard"
+    },
+    "faint": {
+      "proximity": 38,
+      "detail": 80,
+      "preserve": 87,
+      "shape": "auto",
+      "adaptive": true,
+      "mode": "local",
+      "nailong": true,
+      "strokes": [],
+      "quality": "standard"
+    },
+    "scenic": {
+      "proximity": 3,
+      "detail": 100,
+      "preserve": 80,
+      "shape": "auto",
+      "adaptive": true,
+      "mode": "local",
+      "nailong": true,
+      "strokes": [],
+      "quality": "standard"
+    },
+    "deep": {
+      "proximity": 26,
+      "detail": 90,
+      "preserve": 70,
+      "shape": "auto",
+      "adaptive": true,
+      "mode": "local",
+      "nailong": true,
+      "strokes": [],
+      "quality": "fine"
+    },
+    "alpine-vivid": {
+      "proximity": 10,
+      "detail": 96,
+      "preserve": 42,
+      "shape": "auto",
+      "adaptive": true,
+      "mode": "local",
+      "nailong": true,
+      "strokes": [],
+      "quality": "fine"
+    },
+    "alpine-full": {
+      "mode": "full",
+      "quality": "fine"
+    },
+    "full": {
+      "mode": "full",
+      "quality": "standard"
+    },
+    "bust": {
+      "mode": "full",
+      "quality": "standard"
+    },
+    "original": {
+      "mode": "full",
+      "quality": "standard"
+    },
+    "banana": {
+      "mode": "full",
+      "quality": "standard"
+    }
+  },
+  "fixtures": {
+    "settings": "tests/fixtures/settings.json",
+    "source": "tests/fixtures/ginkgo.rgba",
+    "bananaSource": "tests/fixtures/banana.rgba",
+    "target": "tests/fixtures/nailong.rgba",
+    "n": 256,
+    "bodyTarget": "tests/fixtures/body.rgba",
+    "landscapes": [
+      "tests/fixtures/ginkgo.rgba",
+      "tests/fixtures/sunflower.rgba",
+      "tests/fixtures/coast.rgba",
+      "tests/fixtures/alpine.rgba"
+    ],
+    "originalBody": "tests/fixtures/character.rgba",
+    "alpineFull": "tests/fixtures/alpine-full.rgba"
+  },
+  "comparison": {
+    "presets": "media/stills/presets.png",
+    "modes": "media/stills/modes.png",
+    "framing": "media/stills/framing.png",
+    "landscapes": "media/stills/landscapes.png",
+    "alpine": "media/stills/alpine-update.png"
+  },
+  "audit": {
+    "frames": 3380,
+    "checkedSlots": 191575040,
+    "result": "PASS",
+    "report": "evidence/pixel-audit.json",
+    "track": "evidence/eye-trace.csv",
+    "edge": "evidence/contours.json",
+    "trace": {
+      "sourceID": 36012,
+      "sourceXY": [
+        172,
+        140
+      ],
+      "destinationID": 9072,
+      "destinationXY": [
+        112,
+        35
+      ],
+      "rgba": [
+        52,
+        31,
+        8,
+        255
+      ]
+    },
+    "framing": "evidence/framing.json",
+    "landscapes": "evidence/landscapes.json",
+    "upgrade": "evidence/upgrade.json",
+    "media": "evidence/media.json",
+    "codec": "evidence/codec.json",
+    "color": "evidence/color.json"
+  },
+  "commands": {
+    "checkFiles": "node scripts/verify.cjs",
+    "build": "node scripts/build.cjs --video",
+    "audit": "node tests/check-pixels.cjs",
+    "comparison": "node scripts/compare.cjs",
+    "png": "node scripts/render.cjs natural particles 4",
+    "video": "node scripts/render.cjs natural particles 4 --mp4",
+    "framing": "node tests/check-framing.cjs",
+    "upgrade": "node tests/check-upgrade.cjs",
+    "landscapes": "node tests/check-landscapes.cjs",
+    "browser": "node scripts/capture.cjs",
+    "media": "node tests/check-media.cjs",
+    "codec": "node tests/codec.cjs",
+    "presets": "node scripts/presets.cjs generated/presets",
+    "color": "node tests/check-color.cjs"
+  },
+  "reference": "https://github.com/Spu7Nix/obamify"
+}

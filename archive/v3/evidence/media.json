@@ -1,0 +1,84 @@
+{
+  "decodedPNG": [
+    "snow-start",
+    "snow-local-end",
+    "snow-full-end",
+    "banana-full-start",
+    "banana-full-end",
+    "snow-soft-end"
+  ],
+  "motion": [
+    {
+      "name": "snow-local.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "4.500000",
+      "nb_frames": "108"
+    },
+    {
+      "name": "snow-full.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "4.500000",
+      "nb_frames": "108"
+    },
+    {
+      "name": "banana-full.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "4.500000",
+      "nb_frames": "108"
+    },
+    {
+      "name": "snow-soft.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "4.500000",
+      "nb_frames": "108"
+    },
+    {
+      "name": "snow-local.gif",
+      "codec_name": "gif",
+      "width": 512,
+      "height": 512,
+      "r_frame_rate": "20/1",
+      "duration": "4.500000",
+      "nb_frames": "62"
+    },
+    {
+      "name": "presets.gif",
+      "codec_name": "gif",
+      "width": 776,
+      "height": 300,
+      "r_frame_rate": "20/1",
+      "duration": "4.500000",
+      "nb_frames": "90"
+    }
+  ],
+  "codecExample": {
+    "snow-local-end.png": {
+      "uniqueRGBA": 36465,
+      "changedPositions": 0,
+      "positionsWithRGBANotInSample": 0
+    },
+    "snow-local.gif": {
+      "uniqueRGBA": 256,
+      "changedPositions": 65173,
+      "positionsWithRGBANotInSample": 22923
+    },
+    "snow-local.mp4": {
+      "uniqueRGBA": 23222,
+      "changedPositions": 63562,
+      "positionsWithRGBANotInSample": 30778
+    }
+  },
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+}

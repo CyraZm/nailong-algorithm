@@ -1,0 +1,21 @@
+{
+  "browser": "159.0.8154.113",
+  "result": [
+    {
+      "sent": 132,
+      "received": 132,
+      "orderOK": true,
+      "metadata": true,
+      "mode": "quality",
+      "result": "PASS"
+    },
+    {
+      "sent": 132,
+      "received": 132,
+      "orderOK": true,
+      "metadata": true,
+      "mode": "realtime",
+      "result": "PASS"
+    }
+  ]
+}

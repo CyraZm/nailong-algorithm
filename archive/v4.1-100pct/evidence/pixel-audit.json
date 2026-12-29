@@ -1,0 +1,630 @@
+{
+  "version": "4.1",
+  "testedFrames": 3380,
+  "checkedSlots": 191575040,
+  "cases": [
+    {
+      "label": "natural-24",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 22486,
+      "endpointDifferentRGBA": 22446,
+      "meanEndpointDistance": 1.860704,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 132,
+      "framesVerified": 660
+    },
+    {
+      "label": "full-24",
+      "n": 256,
+      "mode": "full",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 65513,
+      "endpointDifferentRGBA": 65509,
+      "meanEndpointDistance": 42.330469,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 132,
+      "framesVerified": 660
+    },
+    {
+      "label": "banana-24",
+      "n": 256,
+      "mode": "full",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 64771,
+      "endpointDifferentRGBA": 37223,
+      "meanEndpointDistance": 26.823849,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 132,
+      "framesVerified": 660
+    },
+    {
+      "label": "vivid-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 40819,
+      "endpointDifferentRGBA": 40719,
+      "meanEndpointDistance": 5.607089,
+      "styles": [
+        "particles"
+      ],
+      "framesPerStyle": 110,
+      "framesVerified": 110
+    },
+    {
+      "label": "natural-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 22486,
+      "endpointDifferentRGBA": 22446,
+      "meanEndpointDistance": 1.860704,
+      "styles": [
+        "particles"
+      ],
+      "framesPerStyle": 110,
+      "framesVerified": 110
+    },
+    {
+      "label": "faint-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 6754,
+      "endpointDifferentRGBA": 6747,
+      "meanEndpointDistance": 0.47547,
+      "styles": [
+        "particles"
+      ],
+      "framesPerStyle": 110,
+      "framesVerified": 110
+    },
+    {
+      "label": "scenic-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 35802,
+      "endpointDifferentRGBA": 35634,
+      "meanEndpointDistance": 5.746737,
+      "styles": [
+        "particles"
+      ],
+      "framesPerStyle": 110,
+      "framesVerified": 110
+    },
+    {
+      "label": "local-24",
+      "n": 24,
+      "mode": "local",
+      "quality": "optimal",
+      "active": 564,
+      "locked": 12,
+      "endpointMoved": 62,
+      "endpointDifferentRGBA": 62,
+      "meanEndpointDistance": 0.207243,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-24",
+      "n": 24,
+      "mode": "full",
+      "quality": "optimal",
+      "active": 576,
+      "locked": 0,
+      "endpointMoved": 570,
+      "endpointDifferentRGBA": 570,
+      "meanEndpointDistance": 6.741009,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "local-64",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4028,
+      "locked": 68,
+      "endpointMoved": 947,
+      "endpointDifferentRGBA": 945,
+      "meanEndpointDistance": 0.802818,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-64",
+      "n": 64,
+      "mode": "full",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 4063,
+      "endpointDifferentRGBA": 4063,
+      "meanEndpointDistance": 17.95502,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "local-96",
+      "n": 96,
+      "mode": "local",
+      "quality": "fast",
+      "active": 9060,
+      "locked": 156,
+      "endpointMoved": 2675,
+      "endpointDifferentRGBA": 2675,
+      "meanEndpointDistance": 1.344791,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-96",
+      "n": 96,
+      "mode": "full",
+      "quality": "fast",
+      "active": 9216,
+      "locked": 0,
+      "endpointMoved": 9192,
+      "endpointDifferentRGBA": 9192,
+      "meanEndpointDistance": 26.759761,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "local-128",
+      "n": 128,
+      "mode": "local",
+      "quality": "fine",
+      "active": 16108,
+      "locked": 276,
+      "endpointMoved": 5979,
+      "endpointDifferentRGBA": 5974,
+      "meanEndpointDistance": 1.835716,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-128",
+      "n": 128,
+      "mode": "full",
+      "quality": "fast",
+      "active": 16384,
+      "locked": 0,
+      "endpointMoved": 16350,
+      "endpointDifferentRGBA": 16350,
+      "meanEndpointDistance": 35.49662,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "local-160",
+      "n": 160,
+      "mode": "local",
+      "quality": "fast",
+      "active": 25168,
+      "locked": 432,
+      "endpointMoved": 9405,
+      "endpointDifferentRGBA": 9398,
+      "meanEndpointDistance": 2.310462,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-160",
+      "n": 160,
+      "mode": "full",
+      "quality": "fast",
+      "active": 25600,
+      "locked": 0,
+      "endpointMoved": 25569,
+      "endpointDifferentRGBA": 25569,
+      "meanEndpointDistance": 44.363352,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "local-256",
+      "n": 256,
+      "mode": "local",
+      "quality": "fast",
+      "active": 64428,
+      "locked": 1108,
+      "endpointMoved": 27346,
+      "endpointDifferentRGBA": 27292,
+      "meanEndpointDistance": 3.761166,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-256",
+      "n": 256,
+      "mode": "full",
+      "quality": "fast",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 65499,
+      "endpointDifferentRGBA": 65498,
+      "meanEndpointDistance": 71.085056,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "local-384",
+      "n": 384,
+      "mode": "local",
+      "quality": "fast",
+      "active": 144984,
+      "locked": 2472,
+      "endpointMoved": 68152,
+      "endpointDifferentRGBA": 60046,
+      "meanEndpointDistance": 5.511791,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "full-384",
+      "n": 384,
+      "mode": "full",
+      "quality": "fast",
+      "active": 147456,
+      "locked": 0,
+      "endpointMoved": 147425,
+      "endpointDifferentRGBA": 147379,
+      "meanEndpointDistance": 107.45753,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "preserve100",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 0,
+      "locked": 4096,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "preserve50",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 935,
+      "endpointDifferentRGBA": 935,
+      "meanEndpointDistance": 0.509158,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "prox0",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 3134,
+      "endpointDifferentRGBA": 3133,
+      "meanEndpointDistance": 13.392748,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "prox50",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 180,
+      "endpointDifferentRGBA": 180,
+      "meanEndpointDistance": 0.079063,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "identical",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "same-full",
+      "n": 64,
+      "mode": "full",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "original-full",
+      "n": 256,
+      "mode": "full",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "bust-full",
+      "n": 256,
+      "mode": "full",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 65493,
+      "endpointDifferentRGBA": 65491,
+      "meanEndpointDistance": 68.969313,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "alpine-vivid",
+      "n": 256,
+      "mode": "local",
+      "quality": "fine",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 57645,
+      "endpointDifferentRGBA": 55803,
+      "meanEndpointDistance": 14.947275,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    },
+    {
+      "label": "alpine-full",
+      "n": 256,
+      "mode": "full",
+      "quality": "fine",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 63499,
+      "endpointDifferentRGBA": 21732,
+      "meanEndpointDistance": 22.620869,
+      "styles": [
+        "particles",
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 40
+    }
+  ],
+  "trace": {
+    "sourceID": 36269,
+    "sourceXY": [
+      173,
+      141
+    ],
+    "destinationID": 9072,
+    "destinationXY": [
+      112,
+      35
+    ],
+    "rgba": [
+      59,
+      35,
+      8,
+      255
+    ]
+  },
+  "result": "PASS"
+}

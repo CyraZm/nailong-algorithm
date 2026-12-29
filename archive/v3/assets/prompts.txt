@@ -1,0 +1,7 @@
+示例图集（4 张明亮写实风景摄影，1248×1248 无缝四宫格，assets/atlas.jpg）：
+1. 银杏大道：Bright, natural, photorealistic 1:1 DSLR photograph of a sunny autumn park avenue lined with lush golden-yellow ginkgo trees, warm afternoon sunlight filtering through translucent leaves onto a sunlit stone pathway scattered with fallen yellow leaves.
+2. 向日葵田：Bright, natural, photorealistic 1:1 DSLR landscape photograph of a sunlit golden sunflower field in full bloom during warm afternoon daylight, rustic wooden fence, clear blue sky with soft fluffy white clouds.
+3. 海滨栈道：Bright, natural, photorealistic 1:1 DSLR golden-hour coastal beach scene with warm creamy sand, gentle turquoise waves with white sea foam, weathered sunlit wooden boardwalk, coastal dune grass, warm pastel sky.
+4. 雪山草甸：Bright, natural, photorealistic 1:1 DSLR landscape photograph of a sunny Swiss alpine meadow in summer, wildflowers, wooden chalet, bright snow-dusted mountain peaks under clear azure sky.
+
+另有白底香蕉示例（assets/banana.jpg）与精裁正方形上半身奶龙目标（assets/nailong.jpg）。

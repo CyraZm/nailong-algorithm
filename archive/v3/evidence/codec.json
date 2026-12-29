@@ -1,0 +1,21 @@
+{
+  "browser": "159.0.8154.113",
+  "result": [
+    {
+      "sent": 108,
+      "received": 98,
+      "orderOK": true,
+      "metadata": true,
+      "mode": "realtime",
+      "result": "浏览器返回的编码格式不兼容"
+    },
+    {
+      "sent": 108,
+      "received": 108,
+      "orderOK": true,
+      "metadata": true,
+      "mode": "quality",
+      "result": "PASS"
+    }
+  ]
+}

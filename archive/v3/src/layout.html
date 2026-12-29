@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src blob:; worker-src blob:; connect-src 'none'; object-src 'none'">
+<title>奶龙算法 · 专精奶龙局部浮现</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='%23ffcf32' rx='5' stroke='black' stroke-width='2'/%3E%3Cpath d='M6 8h3v4H6zm8 0h3v4h-3z'/%3E%3C/svg%3E">
+<style>
+__STYLE__
+</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.7Q6 3 7.6 4l12 7q1.5 1 0 2l-12 7Q6 21 6 19.3Z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h3v16H6zm9 0h3v16h-3z" fill="currentColor"/></symbol>
+  <symbol id="i-step" viewBox="0 0 24 24"><path d="M5 5v14m13-14L8 12l10 7z" stroke-width="2.5"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="m16 2 4 4-4 4M4 11V9a3 3 0 0 1 3-3h13M8 22l-4-4 4-4m12-1v2a3 3 0 0 1-3 3H4"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-crop" viewBox="0 0 24 24"><path d="M6 3v15h15M3 6h15v15"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10a8.6 8.6 0 1 1 .8 6"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.2c-1 .8-2 1.1-2 2.8m0 3h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M3.7 5 12 2l8.3 3v6q0 6-8.3 11-8.3-5-8.3-11Z"/><path d="m8.5 11.5 2.4 2.4 4.8-5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.3-7 10-7 10 7 10 7-3.3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+  <symbol id="i-picture" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.4" cy="8.4" r="1.5"/><path d="m3 18 5-5 3 3 5-6 5 6"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+  <symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h6m4 0h8"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></symbol>
+  <symbol id="i-emerge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="2.5 3.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><path d="M2 8q5-6 10 0t10 0M2 15q5-6 10 0t10 0"/></symbol>
+  <symbol id="i-burst" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l2.7 2.7m8.6 8.6L19 19M5 19l2.7-2.7m8.6-8.6L19 5"/></symbol>
+  <symbol id="i-line" viewBox="0 0 24 24"><path d="M3 12h18m-5-5 5 5-5 5M3 7h6M3 17h6"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24"><path d="M8 14 18 3a2 2 0 0 1 3 3L11 17M8 14c-6-1-3 6-6 6 4 2 10 1 9-3Z"/></symbol>
+  <symbol id="i-focus" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5"/><circle cx="12" cy="12" r="4.5"/></symbol>
+  <symbol id="i-trace" viewBox="0 0 24 24"><circle cx="6.5" cy="12" r="3"/><circle cx="17.5" cy="12" r="3"/><path d="M9.5 12h5m-2.5-3 3 3-3 3"/></symbol>
+</svg>
+<div class="shell">
+  <header class="top">
+    <div class="wordmark">
+      <svg class="brand" viewBox="0 0 46 42" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="#1b1b18" d="M12 2h16v4h5v7h4v8h4v12h-5v5H14v-4H8v-6H5V10h4V6h3Z"/>
+        <path fill="#ffcf29" d="M13 6h14v4h3v6h3v8h4v6h-5v4H17v-4h-5v-5H9V12h4Z"/>
+        <path fill="#eb9c08" d="M12 26h4v3h16v-2h5v3h-5v4H17v-4h-5Z"/>
+        <path fill="#1b1b18" d="M4 18h11v3H4zm11-8h6v6h-6zm-4 28h11v4H11zm16 0h9v4h-9z"/>
+        <path fill="white" d="M15 10h2v2h-2Z"/>
+        <path d="M35 1h4v4h-4zm6 8h5v5h-5zM0 30h4v4H0Z" fill="#1b1b18"/>
+      </svg>
+      <h1>奶龙算法</h1><span>NAILONG 3.0</span>
+    </div>
+    <div class="rightHead">
+      <span class="local">{{shield}}图片仅在本机处理</span>
+      <button class="quiet" id="helpBtn">{{help}}玩法与原理</button>
+    </div>
+  </header>
+  <main>
+    <section class="preview panel" id="stage" aria-label="重排预览">
+      <div class="surface" id="surface">
+        <div class="viewport" id="viewport">
+          <canvas id="screen" role="img" aria-label="原图像素拼成的奶龙重排动画"></canvas>
+          <canvas id="compareView" hidden aria-label="对照参考图"></canvas>
+          <i class="reg tl"></i><i class="reg tr"></i><i class="reg bl"></i><i class="reg br"></i>
+        </div>
+        <div class="hud">
+          <div class="status"><i></i><span id="phase" aria-live="polite">准备中</span></div>
+          <div class="modes">
+            <button id="beforeBtn" class="ghost" title="按住查看原图（A）">{{picture}}按住看原图</button>
+            <button id="compare" class="ghost" title="按住查看奶龙目标（T）">{{eye}}按住看奶龙</button>
+            <button id="traceBtn" class="ghost" title="并排对比像素从哪来、到哪去（P）">{{trace}}像素对比</button>
+            <button id="expand" class="iconbtn" aria-label="放大预览" title="放大预览（F）">{{expand}}</button>
+          </div>
+        </div>
+        <div class="loading" hidden id="loading"><span></span><b id="loadText">正在深度收敛…</b></div>
+        <div class="dragHint">松开以更换原图（自动裁剪为正方形）</div>
+      </div>
+      <div class="transport">
+        <button class="play" id="play" aria-label="播放重排" title="播放 / 暂停（空格）">{{play}}</button>
+        <button class="iconbtn" id="rewind" aria-label="回到原图" title="回到原图（Home）">{{step}}</button>
+        <input aria-label="播放进度" type="range" id="timeline" min="0" max="1000" step="1" value="0">
+        <button class="iconbtn" id="end" title="查看结果（End）" aria-label="查看重排结果">{{step}}</button>
+        <output class="time" id="elapsed">0.0 / 4.0 s</output>
+        <button class="iconbtn" id="repeat" aria-label="往返循环" aria-pressed="false" title="往返循环">{{loop}}</button>
+      </div>
+    </section>
+    <aside class="controls panel">
+      <section class="inputs">
+        <div class="sectionhead"><h2>{{picture}}上传原图</h2><button id="library" class="quiet">{{grid}}示例库</button></div>
+        <div class="slot uploadCard" data-side="0">
+          <button class="thumb" aria-label="更换原图" title="点击、拖入或粘贴图片，自动居中裁剪为正方形">
+            <canvas id="aImg"></canvas><span class="replace">{{upload}}更换</span>
+          </button>
+          <div class="uploadMeta">
+            <b id="sourceName">银杏大道</b>
+            <span>自动居中裁剪为正方形</span>
+            <div class="uploadActions">
+              <button class="secondary sm" id="pickBtn">{{upload}}更换原图</button>
+              <button class="secondary sm" id="cropBtn">{{crop}}裁剪</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="settings">
+        <div class="sectionhead"><h2>{{tune}}重排设置</h2><div class="headBtns"><button id="maskBtn" class="quiet">{{brush}}权重图</button><button class="quiet" id="reset">{{undo}}重置</button></div></div>
+        <div class="choices" id="mode" role="group" aria-label="重排模式">
+          <button data-mode="local" aria-pressed="true">{{focus}}局部浮现</button>
+          <button data-mode="full">{{grid}}完全重排</button>
+        </div>
+        <div id="localBox">
+          <div class="tuneLine">
+            <label for="proximity">就近权重 <output id="proxNumber">26</output></label>
+            <div id="strength" role="group" aria-label="效果预设"><button data-level="vivid">鲜明</button><button data-level="natural" aria-pressed="true">自然</button><button data-level="faint">隐约</button></div>
+          </div>
+          <input type="range" id="proximity" min="0" max="50" value="26" step="1" aria-describedby="proxHelp">
+          <div class="captions" id="proxHelp"><span>0 · 更像奶龙</span><span>更像原图 · 50</span></div>
+        </div>
+        <div id="fullBox" hidden>
+          <div class="autoRow">
+            <label for="smart">自动匹配留白</label>
+            <button class="helpMark" id="smartHelp" aria-expanded="false" title="留白有什么作用？" aria-label="了解自动匹配留白">{{help}}</button>
+            <label class="toggle"><input type="checkbox" id="smart" checked><span></span></label>
+          </div>
+          <p class="note">整张图全部参与重排，适合用相近配色拼出完整上半身奶龙。</p>
+          <p id="autoDetails" hidden>白底偏多时适度裁去多余白边、主体偏大时缩小补白，使采样网格的彩色像素占比与奶龙一致；重排内核依然严格逐像素守恒，关闭后按当前构图直接重排。</p>
+        </div>
+        <div class="field">
+          <div class="fieldHead"><span>像素网格</span><div class="gridRight"><output id="quantity">65,536 个像素</output><select id="quality" aria-label="收敛深度" title="更深的 Obamify 迭代收敛会计算稍久，但细节更细腻自然"><option value="fast">快速预览</option><option value="standard" selected>标准收敛</option><option value="fine">深度收敛</option></select></div></div>
+          <div id="res" class="choices mono" role="group" aria-label="像素网格">
+            <button data-res="64">64²</button><button data-res="96">96²</button><button data-res="128">128²</button><button data-res="160">160²</button><button data-res="256" aria-pressed="true">256²</button><button data-res="384">384²</button>
+          </div>
+        </div>
+        <div class="field">
+          <div class="fieldHead"><span>运动方式</span></div>
+          <div id="style" class="choices" role="group" aria-label="运动方式">
+            <button data-style="emerge" aria-pressed="true">{{emerge}}浮现</button>
+            <button data-style="flow">{{flow}}流动</button>
+            <button data-style="burst">{{burst}}聚散</button>
+            <button data-style="line">{{line}}直线</button>
+          </div>
+        </div>
+        <div class="field speed">
+          <div class="fieldHead"><label for="duration">动画时长</label><output id="seconds">4.0 秒</output></div>
+          <input id="duration" type="range" min="1" max="8" value="4" step="0.5">
+        </div>
+      </section>
+      <div class="actionBar">
+        <button class="primary" id="runBtn">{{play}}开始重排</button>
+        <button class="secondary" id="exportBtn">{{download}}导出</button>
+      </div>
+    </aside>
+  </main>
+  <footer><span>拖入或粘贴图片，自动居中裁剪为正方形</span><span><kbd>空格</kbd> 播放 / 暂停　<kbd>←</kbd> <kbd>→</kbd> 逐帧查看</span></footer>
+</div>
+
+<dialog id="libDialog">
+  <div class="modalHead"><h2>示例原图</h2><button class="iconbtn" data-close aria-label="关闭">{{cross}}</button></div>
+  <div id="libraryGrid"></div>
+  <div class="restoreRow"><button id="snow" class="secondary">银杏大道 · 局部浮现</button><button id="restore" class="secondary">香蕉 · 完全重排</button></div>
+</dialog>
+<dialog id="editDialog">
+  <div class="modalHead"><h2 id="cropTitle">调整原图方形裁剪</h2><button class="iconbtn" data-close aria-label="关闭">{{cross}}</button></div>
+  <div class="editWindow"><canvas id="editCanvas" width="620" height="620" aria-label="拖动图片调整正方形取景"></canvas></div>
+  <div class="fieldHead"><label for="zoom">拖动图片调整取景</label><output id="scaleText"></output></div>
+  <input type="range" id="zoom" min=".35" max="5" step=".005" value="1">
+  <div class="coord"><label for="xOffset">水平位置</label><input id="xOffset" type="range" min="-.48" max=".48" step=".001"><output id="xText"></output></div>
+  <div class="coord"><label for="yOffset">垂直位置</label><input id="yOffset" type="range" min="-.48" max=".48" step=".001"><output id="yText"></output></div>
+  <div class="editActions"><button class="secondary" id="cover">居中铺满</button><button class="secondary" id="fit">完整留白</button><button id="applyCrop" class="primary">应用</button></div>
+</dialog>
+<dialog id="weightDialog">
+  <div class="modalHead"><h2>{{tune}}奶龙权重与保护区</h2><button class="iconbtn" aria-label="取消调整" data-close>{{cross}}</button></div>
+  <div class="weightGrid">
+    <div class="weightLeft">
+      <div class="choices" id="maskView" role="group" aria-label="权重预览">
+        <button data-view="mask" aria-pressed="true">权重图</button>
+        <button data-view="preview">效果预览</button>
+      </div>
+      <div id="workArea"><canvas id="weightCanvas" width="320" height="320" aria-label="在图上标记需要加强或保护的区域"></canvas><i id="brushRing" hidden></i></div>
+      <div class="legend"><span><i class="redMark"></i>五官重点</span><span><i class="yellowMark"></i>柔化主体</span><span><i class="blueMark"></i>借色区</span><span><i class="grayMark"></i>锁定</span></div>
+      <p class="note" id="maskInfo"></p>
+    </div>
+    <div class="weightRight">
+      <div class="field"><div class="fieldHead"><label for="detail">五官与细节权重</label><output id="detailVal"></output></div><input id="detail" type="range" min="0" max="100" step="1"><p>控制奶龙双眼、抿嘴、抱肚双手和手臂阴影线的权重。</p></div>
+      <div class="field"><div class="fieldHead"><label for="preserve">原图颜色锚定</label><output id="preserveVal"></output></div><input id="preserve" type="range" min="0" max="100" step="1"><p>0% 为纯 Obamify 风格；调高后更强力保留原位置色调，100% 完全静止。</p></div>
+      <div class="brushes">
+        <div class="fieldHead"><span>手绘微调</span><div><button id="undoMark" class="quiet" aria-label="撤销上一笔">{{undo}}撤销</button><button id="clearMarks" class="quiet">清空</button></div></div>
+        <div class="choices" id="brushMode" role="group" aria-label="画笔模式">
+          <button data-brush="-1">锁定</button><button data-brush="1">加强</button><button data-brush="0">擦除</button>
+        </div>
+        <div class="brushSize"><label for="penSize">笔刷大小</label><input id="penSize" type="range" min="1" max="18" step=".5" value="5"><output id="penVal">5%</output></div>
+      </div>
+    </div>
+  </div>
+  <div class="bottomBar"><button id="undoWeights" class="quiet">{{undo}}恢复推荐值</button><button id="useWeights" class="primary">{{check}}应用设置</button></div>
+</dialog>
+
+<dialog id="help">
+  <div class="modalHead"><h2>玩法与原理</h2><button class="iconbtn" data-close aria-label="关闭">{{cross}}</button></div>
+  <article>
+    <h3>专精奶龙 · 正方形上半身</h3>
+    <p>3.0 版将奶龙目标精裁为 596 × 596 正方形上半身（保留标志性的大眼、抿嘴和抱肚双手，彻底去除脚部与脚底阴影），并针对双眼、嘴线、双手与手臂折痕手工调校权重图。点「原图」上传或拖入任意图片，程序会自动居中裁剪成正方形（也可点右上角裁剪图标微调取景）。</p>
+    <h3>为什么更像原版 Obamify？</h3>
+    <p>局部浮现采用与原作者 Spu7Nix/Obamify 一致的纯感知 RGB 色彩误差 + 四次方空间距离惩罚（W·ΔRGB² + P·d⁴），外沿向内平滑羽化归零、全图参与多代几何衰减深度交换：大块颜色留在原地，只有附近细线条和明暗在局部十几个像素内悄悄重组出奶龙五官，彻底消除生硬外轮廓。</p>
+    <p>「收敛深度」决定交换尝试次数：快速预览（300 次/格）、标准收敛（1,200 次/格，默认）、深度收敛（3,840 次/格）。深度模式耗时稍长，但点画质感更细腻，计算时会在画布上实时呈现收敛进度。</p>
+    <p>「隐约」档位对应高就近权重，适合二次元或照片做“不经意间浮现”效果；「鲜明」更强调奶龙形态。</p>
+    <h3>浮现动效与像素守恒</h3>
+    <p>新增默认「浮现」运动曲线：前 60% 让需移动的像素如细沙般局部微漂，后 35% 突然加速聚拢定焦。无论哪种运动方式，每帧都严格使用采样后原图的全部像素，每个像素恰好出现一次且 RGBA 原封不动。点击预览区右上角「像素对比」即可并排点选任意像素，验证它的出发位置、落点坐标与精确 RGB 颜色。</p>
+    <details><summary>算法源码与素材说明</summary>
+      <p>灵感与核心代价函数参照 Spu7Nix 的 Obamify。此网页独立实现专精奶龙的权重图、深度交换收敛与逐帧无损落位。奶龙素材取自用户提供的角色图精裁上半身。</p>
+      <button id="getJS" class="secondary">{{download}}下载奶龙算法 JS</button>
+      <button id="getPrompts" class="secondary">{{download}}素材提示词</button>
+    </details>
+  </article>
+</dialog>
+<dialog id="traceDialog">
+  <div class="modalHead">
+    <div class="traceTitle"><h2>{{trace}}像素对比与追踪</h2><span class="traceSpec" id="traceSpec">256 × 256</span></div>
+    <button class="iconbtn" aria-label="关闭像素对比" data-close>{{cross}}</button>
+  </div>
+  <div class="traceBar">
+    <p class="traceHint">点击或拖动任意一侧像素，查看它从哪来 / 到哪去（方向键可逐格微调）</p>
+    <div class="traceTools">
+      <label class="miniCheck"><input type="checkbox" id="traceLinkToggle" checked><span>显示连线</span></label>
+      <label class="miniCheck"><input type="checkbox" id="traceHoverToggle"><span>悬停跟随</span></label>
+      <button class="secondary sm" id="traceRandBtn">随机移动像素</button>
+    </div>
+  </div>
+  <div class="traceStage" id="traceStage">
+    <div class="traceCol" id="traceSrcCol">
+      <div class="traceHead"><span class="colTag src">原图 · 出发位置</span><output id="traceSrcXY">(0, 0)</output></div>
+      <div class="traceCanvasWrap">
+        <canvas id="traceSrcCanvas" aria-label="采样原图网格，点击查看该像素的去向"></canvas>
+        <i class="tracePin src" id="traceSrcPin"></i>
+      </div>
+    </div>
+    <div class="traceCol" id="traceDstCol">
+      <div class="traceHead"><span class="colTag dst">重排结果 · 目标落点</span><output id="traceDstXY">(0, 0)</output></div>
+      <div class="traceCanvasWrap">
+        <canvas id="traceDstCanvas" aria-label="重排结果网格，点击查看该像素来自原图何处"></canvas>
+        <i class="tracePin dst" id="traceDstPin"></i>
+      </div>
+    </div>
+    <svg id="traceSvg" class="traceOverlay" aria-hidden="true">
+      <defs>
+        <marker id="traceArrow" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#d9481e"/>
+        </marker>
+      </defs>
+      <path id="tracePathHalo" class="traceHalo" d=""/>
+      <path id="tracePathMain" class="traceMain" d="" marker-end="url(#traceArrow)"/>
+      <circle id="traceStartDot" class="traceDot" r="4.5" cx="0" cy="0"/>
+    </svg>
+  </div>
+  <div class="traceInspector">
+    <div class="loupeBox">
+      <canvas id="traceSrcLoupe" width="99" height="99" title="点击放大镜微调原图像素"></canvas>
+      <span>原图 11×11</span>
+    </div>
+    <div class="traceMeta">
+      <div class="traceRoute" id="traceRoute">原图 (0, 0) → 重排后 (0, 0)</div>
+      <div class="traceSub" id="traceSub">像素编号 #0 · 位移 Δx 0, Δy 0 · 直线距离 0.0 格</div>
+      <div class="swatchRow">
+        <span class="swatchPair"><i id="traceSrcSwatch"></i><small>原图</small></span>
+        <span class="eqSign">=</span>
+        <span class="swatchPair"><i id="traceDstSwatch"></i><small>重排后</small></span>
+        <code id="traceColorCode">RGB(0, 0, 0) · #000000</code>
+        <span class="traceBadge" id="traceExact">颜色完全一致</span>
+      </div>
+    </div>
+    <div class="loupeBox">
+      <canvas id="traceDstLoupe" width="99" height="99" title="点击放大镜微调结果像素"></canvas>
+      <span>结果 11×11</span>
+    </div>
+  </div>
+</dialog>
+<dialog id="exportDialog">
+  <div class="modalHead"><h2>导出作品</h2><button class="iconbtn" aria-label="关闭" data-close>{{cross}}</button></div>
+  <div id="exportChoices">
+    <div class="formatList" id="formats">
+      <button data-fmt="mp4"><b>MP4</b><span>高清视频<small id="videoSpec"></small></span>{{arrow}}</button>
+      <button data-fmt="gif"><b>GIF</b><span>循环动图<small id="gifSpec"></small></span>{{arrow}}</button>
+      <button data-fmt="png"><b>PNG</b><span>保存当前帧<small id="pngSpec"></small></span>{{arrow}}</button>
+    </div>
+    <div class="autoRow"><label for="bounce">动画往返播放</label><label class="toggle"><input type="checkbox" id="bounce"><span></span></label></div>
+    <p class="note" id="videoNote">动画会在原图和结果处短暂停留。</p>
+  </div>
+  <div id="encoding" hidden>
+    <div class="fieldHead"><span id="exportPhase">正在编码</span><output id="pct"></output></div>
+    <progress max="100" value="0" id="progress"></progress>
+    <button class="secondary full" id="cancelExport">取消导出</button>
+  </div>
+</dialog>
+<input type="file" id="openFile" accept="image/png,image/webp,image/jpeg,image/gif,image/avif,image/bmp" hidden>
+<div id="toast" role="status" hidden></div>
+<script>
+__ENGINE__
+__ENCODER__
+__APP__
+</script>
+<script type="application/json" id="media">__ASSETS__</script>
+<script>startPage();</script>
+</body>
+</html>

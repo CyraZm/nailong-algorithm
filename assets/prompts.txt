@@ -1,0 +1,16 @@
+示例图集（4 张明亮写实风景摄影，1248×1248 无缝四宫格，assets/atlas.jpg）：
+1. 银杏大道：Bright, natural, photorealistic 1:1 DSLR photograph of a sunny autumn park avenue lined with lush golden-yellow ginkgo trees, warm afternoon sunlight filtering through translucent leaves onto a sunlit stone pathway scattered with fallen yellow leaves.
+2. 向日葵田：Bright, natural, photorealistic 1:1 DSLR landscape photograph of a sunlit golden sunflower field in full bloom during warm afternoon daylight, rustic wooden fence, clear blue sky with soft fluffy white clouds.
+3. 海滨栈道：Bright, natural, photorealistic 1:1 DSLR golden-hour coastal beach scene with warm creamy sand, gentle turquoise waves with white sea foam, weathered sunlit wooden boardwalk, coastal dune grass, warm pastel sky.
+4. 雪山草甸：Bright, natural, photorealistic 1:1 DSLR landscape photograph of a sunny Swiss alpine meadow in summer, wildflowers, wooden chalet, bright snow-dusted mountain peaks under clear azure sky.
+
+写实风景拟合图集（内置 ImageGen 生成，assets/landscapes.jpg）。从左上到右下依次为樱花河畔、冰川湖泊、峡谷晚霞、林间溪流。
+Use case: photorealistic-natural.
+Asset type: a single square 2×2 photographic texture atlas for a landscape image processing app. The canvas is split precisely halfway vertically and horizontally. Exactly four equally sized perfectly SQUARE, independent, full-bleed realistic landscape photographs, edge to edge, absolutely NO frames, no gutters, no padding or dividers. No scene may overlap another.
+Top left: a spring riverside footpath with large real pale pink cherry trees in full blossom arching over a narrow winding canal in Kyoto, a few petals in the water, fresh grass and a sliver of blue sky. Soft morning sunshine.
+Top right: a tranquil teal glacial lake in the Canadian Rockies in summer, sunlit gray rocky peaks beyond, dark green pine forest to the right, a few naturally irregular rocks under the clear shallow water in foreground, clean blue sky and scattered clouds.
+Bottom left: a real red sandstone canyon at golden hour in the American Southwest, a meandering river far below, layered ochre cliffs catching low sunlight, a hazy distant horizon under delicate peach clouds. Include dark shadowed ravine walls and detailed fractured rock in foreground.
+Bottom right: a temperate old-growth forest with a shallow stream winding among wet mossy boulders and ferns, a little white-water cascade and realistic dappled daylight filtering through the tall dark trunks. Rich natural leaf greens, deep forest shadows.
+All quadrants are genuine-looking editorial travel photography, varied and believable, shot with 28–35 mm lenses, crisp realistic textures and natural exposure, plausible geography, lifelike scale, subtle unprocessed colors, no HDR or fake glow. No text of any kind, no watermarks, logos, people or animals. No paintings, no illustration, no CGI, no stylization.
+
+另有白底香蕉示例（assets/banana.jpg）。奶龙全身目标来自项目原图（assets/character.jpg），上半身使用方形裁图（assets/nailong.jpg）。

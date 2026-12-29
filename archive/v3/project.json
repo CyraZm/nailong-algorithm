@@ -1,0 +1,103 @@
+{
+  "name": "奶龙算法",
+  "version": "3.0",
+  "language": "zh-CN",
+  "date": "2026-12-27",
+  "oneLine": "专精正方形上半身奶龙目标的 Obamify 风格深度无轮廓像素重排、浮现动效与并排像素追踪引擎。每帧严格保留全部采样原图像素且不改色。",
+  "readFirst": [
+    "README.md",
+    "项目说明清单.md",
+    "docs/视频制作交接.md"
+  ],
+  "entry": {
+    "offline": "奶龙算法.html",
+    "video": "tools/奶龙算法-视频导出版.html",
+    "kernel": "奶龙算法.js",
+    "source": "src/pixels.js",
+    "controller": "src/app.js",
+    "encoder": "src/export.js",
+    "layout": "src/layout.html",
+    "css": "src/style.css",
+    "targetAsset": "assets/nailong.jpg",
+    "sampleAtlas": "assets/atlas.jpg"
+  },
+  "runtime": {
+    "browser": "支持 Canvas 2D 与 Web Worker 的现代浏览器。MP4 需要 WebCodecs 的 H.264 编码器",
+    "node": ">=18",
+    "defaultRuntimeNetwork": false
+  },
+  "default": {
+    "sample": "银杏大道",
+    "fixture": "natural",
+    "motion": "emerge",
+    "n": 256,
+    "seconds": 4,
+    "bounce": false,
+    "quality": "standard",
+    "manualRunButton": true
+  },
+  "samples": [
+    "银杏大道",
+    "向日葵田",
+    "海滨栈道",
+    "雪山草甸",
+    "香蕉"
+  ],
+  "features": {
+    "manualRunAndAutoPlay": true,
+    "bidirectionalAutoFit": true,
+    "sideBySidePixelTracker": {
+      "shortcut": "P",
+      "loupeGrid": "11x11",
+      "arrowKeyNudge": true,
+      "hoverFollowToggle": true
+    }
+  },
+  "kernel": {
+    "call": "createPixelShift(sourceRGBA, targetRGBA, n, options)",
+    "modeIfOptionsOmitted": "full",
+    "destination": "destination[sourceIndex] = destinationIndex",
+    "frame": "frame(progress, style).slice()",
+    "input": "row-major RGBA8, width = height = n, x right y down, zero-based, square cover-cropped",
+    "invariant": "Each sampled source index appears once per unencoded frame with its original RGBA.",
+    "grids": [64, 96, 128, 160, 256, 384],
+    "qualities": ["fast", "standard", "fine"],
+    "motions": ["emerge", "flow", "burst", "line"]
+  },
+  "options": {
+    "vivid": { "mode": "local", "proximity": 10, "detail": 95, "preserve": 0, "quality": "standard" },
+    "natural": { "mode": "local", "proximity": 26, "detail": 85, "preserve": 0, "quality": "standard" },
+    "faint": { "mode": "local", "proximity": 38, "detail": 75, "preserve": 0, "quality": "standard" },
+    "full": { "mode": "full", "quality": "standard" },
+    "banana": { "mode": "full", "quality": "standard" }
+  },
+  "fixtures": {
+    "settings": "tests/fixtures/settings.json",
+    "source": "tests/fixtures/snow.rgba",
+    "bananaSource": "tests/fixtures/banana.rgba",
+    "target": "tests/fixtures/nailong.rgba",
+    "n": 256
+  },
+  "comparison": {
+    "presets": "media/stills/contour-toggle.png",
+    "modes": "media/stills/modes.png",
+    "contoursLegacy": "media/stills/contours.png"
+  },
+  "audit": {
+    "frames": 2142,
+    "checkedSlots": 120586240,
+    "result": "PASS",
+    "report": "evidence/pixel-audit.json",
+    "track": "evidence/eye-trace.csv",
+    "edge": "evidence/contours.json"
+  },
+  "commands": {
+    "checkFiles": "node scripts/verify.cjs",
+    "build": "node scripts/build.cjs --video",
+    "audit": "node tests/check-pixels.cjs",
+    "comparison": "node scripts/compare.cjs",
+    "png": "node scripts/render.cjs natural emerge 4",
+    "video": "node scripts/render.cjs natural emerge 4 --mp4"
+  },
+  "reference": "https://github.com/Spu7Nix/obamify"
+}

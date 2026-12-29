@@ -1,0 +1,121 @@
+{
+  "n": 256,
+  "preset": "vivid",
+  "metric": "Mean absolute per-channel RGB change from input. Strong if >= 30.",
+  "cheek": {
+    "x": [
+      102,
+      122
+    ],
+    "y": [
+      49,
+      64
+    ],
+    "cells": 336
+  },
+  "neck": {
+    "x": [
+      102,
+      134
+    ],
+    "y": [
+      65,
+      85
+    ],
+    "cells": 693
+  },
+  "innerCells": 8595,
+  "bandCells": 3930,
+  "outsideCells": 31204,
+  "rows": [
+    {
+      "name": "coast",
+      "quality": "standard",
+      "iterations": 120,
+      "earlyStopped": false,
+      "v401": {
+        "cheek": 50.187,
+        "cheekStrong": 269,
+        "neck": 40.2,
+        "neckStrong": 488,
+        "inner": 23.117,
+        "band": 21.002,
+        "outside": 2.984,
+        "outsideNewBlue": 15
+      },
+      "v41": {
+        "cheek": 0.815,
+        "cheekStrong": 0,
+        "neck": 1.117,
+        "neckStrong": 0,
+        "inner": 5.217,
+        "band": 18.696,
+        "outside": 1.765,
+        "outsideNewBlue": 8
+      },
+      "beforeCheekFix": {
+        "cheek": 38.129,
+        "cheekStrong": 214,
+        "neck": 8.606,
+        "neckStrong": 81,
+        "inner": 8.275,
+        "band": 16.807,
+        "outside": 2.707,
+        "outsideNewBlue": 11
+      }
+    },
+    {
+      "name": "ginkgo",
+      "quality": "standard",
+      "iterations": 120,
+      "earlyStopped": false,
+      "v401": {
+        "cheek": 23.696,
+        "cheekStrong": 81,
+        "neck": 28.603,
+        "neckStrong": 235,
+        "inner": 36.531,
+        "band": 30.138,
+        "outside": 4.513,
+        "outsideNewBlue": 101
+      },
+      "v41": {
+        "cheek": 5.114,
+        "cheekStrong": 0,
+        "neck": 4.195,
+        "neckStrong": 0,
+        "inner": 8.616,
+        "band": 28.66,
+        "outside": 2.123,
+        "outsideNewBlue": 6
+      }
+    },
+    {
+      "name": "alpine",
+      "quality": "fine",
+      "iterations": 153,
+      "earlyStopped": true,
+      "v401": {
+        "cheek": 74.861,
+        "cheekStrong": 336,
+        "neck": 84.062,
+        "neckStrong": 688,
+        "inner": 26.694,
+        "band": 25.364,
+        "outside": 11.746,
+        "outsideNewBlue": 3710
+      },
+      "v41": {
+        "cheek": 17.794,
+        "cheekStrong": 24,
+        "neck": 19.242,
+        "neckStrong": 110,
+        "inner": 7.346,
+        "band": 24.362,
+        "outside": 4.304,
+        "outsideNewBlue": 1227
+      }
+    }
+  ],
+  "result": "PASS"
+}

@@ -1,0 +1,51 @@
+{
+  "mode": "local",
+  "config": {
+    "proximity": 10,
+    "detail": 96,
+    "preserve": 42,
+    "shape": "auto",
+    "adaptive": true,
+    "regions": {
+      "eyes": 100,
+      "mouth": 100,
+      "cheeks": 100,
+      "neck": 100,
+      "hands": 100,
+      "arms": 100,
+      "body": 100,
+      "rim": 105
+    },
+    "mode": "local",
+    "nailong": true,
+    "strokes": [],
+    "quality": "fine"
+  },
+  "n": 256,
+  "source": {
+    "name": "雪山草甸",
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "w": 620,
+    "h": 620,
+    "sx": 626,
+    "sy": 626
+  },
+  "target": {
+    "name": "奶龙 · 上半身",
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "w": 596,
+    "h": 596,
+    "sx": 0,
+    "sy": 0
+  },
+  "active": 65536,
+  "seconds": 4,
+  "style": "particles",
+  "iterations": 153,
+  "earlyStopped": true,
+  "padding": 0
+}

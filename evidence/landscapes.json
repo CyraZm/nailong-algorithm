@@ -1,0 +1,70 @@
+{
+  "n": 256,
+  "eyePixels": 876,
+  "eyeRegion": [
+    0.42953020134228187,
+    0.13758389261744966,
+    0.07046979865771812,
+    0.06040268456375839
+  ],
+  "source": "RGB MAE to input, entire frame",
+  "eye": "RGB MAE to target in large eye ellipse",
+  "rows": [
+    {
+      "name": "ginkgo",
+      "v3": {
+        "source": 16.023,
+        "eye": 36.597
+      },
+      "v4": {
+        "source": 3.464,
+        "eye": 35.527
+      }
+    },
+    {
+      "name": "sunflower",
+      "v3": {
+        "source": 16.049,
+        "eye": 72.519
+      },
+      "v4": {
+        "source": 3.134,
+        "eye": 62.627
+      }
+    },
+    {
+      "name": "coast",
+      "v3": {
+        "source": 10.698,
+        "eye": 81.642
+      },
+      "v4": {
+        "source": 2.997,
+        "eye": 62.855
+      }
+    },
+    {
+      "name": "alpine",
+      "v3": {
+        "source": 11.553,
+        "eye": 85.65
+      },
+      "v4": {
+        "source": 2.913,
+        "eye": 75.706
+      }
+    }
+  ],
+  "averages": {
+    "source": {
+      "v3": 13.581,
+      "v4": 3.127,
+      "reductionPercent": 76.975
+    },
+    "eye": {
+      "v3": 69.102,
+      "v4": 59.179,
+      "reductionPercent": 14.36
+    }
+  }
+}

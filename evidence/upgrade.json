@@ -1,0 +1,22 @@
+{
+  "bruteForce": 24,
+  "grids": [
+    {
+      "n": 24,
+      "mode": "local",
+      "active": 532,
+      "exact": 37.71542886997987,
+      "regular": 43.155118225025205
+    },
+    {
+      "n": 24,
+      "mode": "full",
+      "active": 576,
+      "exact": 1.7876602227715825,
+      "regular": 2.7666514467484644
+    }
+  ],
+  "randomSeek": true,
+  "adaptation": true,
+  "result": "PASS"
+}

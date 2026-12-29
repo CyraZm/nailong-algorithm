@@ -1,0 +1,46 @@
+{
+  "n": 256,
+  "config": {
+    "proximity": 11,
+    "detail": 96,
+    "preserve": 42,
+    "shape": "auto",
+    "adaptive": true,
+    "mode": "local",
+    "nailong": true,
+    "strokes": [],
+    "quality": "standard",
+    "regions": {
+      "eyes": 100,
+      "mouth": 100,
+      "cheeks": 100,
+      "neck": 100,
+      "hands": 100,
+      "arms": 100,
+      "body": 100,
+      "rim": 105
+    }
+  },
+  "strengths": {
+    "vivid": {
+      "proximity": 5,
+      "detail": 100,
+      "preserve": 20
+    },
+    "natural": {
+      "proximity": 11,
+      "detail": 96,
+      "preserve": 42
+    },
+    "faint": {
+      "proximity": 22,
+      "detail": 90,
+      "preserve": 62
+    },
+    "scenic": {
+      "proximity": 3,
+      "detail": 100,
+      "preserve": 64
+    }
+  }
+}

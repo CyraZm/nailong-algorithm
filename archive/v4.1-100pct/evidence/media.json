@@ -1,0 +1,92 @@
+{
+  "decodedPNG": [
+    "ginkgo-local-start",
+    "ginkgo-local-end",
+    "ginkgo-full-start",
+    "ginkgo-full-end",
+    "banana-full-start",
+    "banana-full-end",
+    "presets",
+    "modes",
+    "alpine-vivid-start",
+    "alpine-vivid-end",
+    "alpine-full-start",
+    "alpine-full-end"
+  ],
+  "motion": [
+    {
+      "name": "ginkgo-local.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "5.500000",
+      "nb_frames": "132",
+      "startMAE": 2.095,
+      "endMAE": 1.157
+    },
+    {
+      "name": "ginkgo-full.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "5.500000",
+      "nb_frames": "132",
+      "startMAE": 2.095,
+      "endMAE": 1.466
+    },
+    {
+      "name": "banana-full.mp4",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "5.500000",
+      "nb_frames": "132",
+      "startMAE": 0.596,
+      "endMAE": 0.388
+    },
+    {
+      "name": "ginkgo-local.gif",
+      "codec_name": "gif",
+      "width": 512,
+      "height": 512,
+      "r_frame_rate": "20/1",
+      "duration": "5.500000",
+      "nb_frames": "82",
+      "startMAE": 3.124,
+      "endMAE": 3.124
+    },
+    {
+      "name": "presets.gif",
+      "codec_name": "gif",
+      "width": 1036,
+      "height": 256,
+      "r_frame_rate": "20/1",
+      "duration": "5.500000",
+      "nb_frames": "110",
+      "startMAE": 3.249,
+      "endMAE": 3.249
+    }
+  ],
+  "codecExample": {
+    "ginkgo-local-end.png": {
+      "uniqueRGBA": 55503,
+      "changedPositions": 0,
+      "positionsWithRGBANotInSample": 0
+    },
+    "ginkgo-local.mp4": {
+      "uniqueRGBA": 36213,
+      "changedPositions": 63544,
+      "positionsWithRGBANotInSample": 47996
+    },
+    "ginkgo-local.gif": {
+      "uniqueRGBA": 256,
+      "changedPositions": 65449,
+      "positionsWithRGBANotInSample": 43789
+    }
+  },
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "result": "PASS"
+}

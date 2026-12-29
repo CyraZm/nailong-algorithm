@@ -1,0 +1,473 @@
+{
+  "version": "3.0",
+  "testedFrames": 2142,
+  "checkedSlots": 120586240,
+  "cases": [
+    {
+      "label": "natural-24",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 36312,
+      "endpointDifferentRGBA": 36266,
+      "meanEndpointDistance": 2.459294,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 108,
+      "framesVerified": 432
+    },
+    {
+      "label": "full-24",
+      "n": 256,
+      "mode": "full",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 65476,
+      "endpointDifferentRGBA": 65475,
+      "meanEndpointDistance": 69.074675,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 108,
+      "framesVerified": 432
+    },
+    {
+      "label": "banana-24",
+      "n": 256,
+      "mode": "full",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 65493,
+      "endpointDifferentRGBA": 57412,
+      "meanEndpointDistance": 58.851916,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 108,
+      "framesVerified": 432
+    },
+    {
+      "label": "vivid-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 42319,
+      "endpointDifferentRGBA": 42264,
+      "meanEndpointDistance": 5.819395,
+      "styles": [
+        "emerge"
+      ],
+      "framesPerStyle": 90,
+      "framesVerified": 90
+    },
+    {
+      "label": "natural-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 36312,
+      "endpointDifferentRGBA": 36266,
+      "meanEndpointDistance": 2.459294,
+      "styles": [
+        "emerge"
+      ],
+      "framesPerStyle": 90,
+      "framesVerified": 90
+    },
+    {
+      "label": "faint-20",
+      "n": 256,
+      "mode": "local",
+      "quality": "standard",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 34026,
+      "endpointDifferentRGBA": 33917,
+      "meanEndpointDistance": 1.244661,
+      "styles": [
+        "emerge"
+      ],
+      "framesPerStyle": 90,
+      "framesVerified": 90
+    },
+    {
+      "label": "local-64",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4028,
+      "locked": 68,
+      "endpointMoved": 1914,
+      "endpointDifferentRGBA": 1914,
+      "meanEndpointDistance": 0.657457,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "full-64",
+      "n": 64,
+      "mode": "full",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 4073,
+      "endpointDifferentRGBA": 4073,
+      "meanEndpointDistance": 17.981161,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "local-96",
+      "n": 96,
+      "mode": "local",
+      "quality": "fast",
+      "active": 9060,
+      "locked": 156,
+      "endpointMoved": 4875,
+      "endpointDifferentRGBA": 4870,
+      "meanEndpointDistance": 0.98511,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "full-96",
+      "n": 96,
+      "mode": "full",
+      "quality": "fast",
+      "active": 9216,
+      "locked": 0,
+      "endpointMoved": 9193,
+      "endpointDifferentRGBA": 9192,
+      "meanEndpointDistance": 26.866991,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "local-128",
+      "n": 128,
+      "mode": "local",
+      "quality": "fine",
+      "active": 16108,
+      "locked": 276,
+      "endpointMoved": 9062,
+      "endpointDifferentRGBA": 9059,
+      "meanEndpointDistance": 1.3341,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "full-128",
+      "n": 128,
+      "mode": "full",
+      "quality": "fast",
+      "active": 16384,
+      "locked": 0,
+      "endpointMoved": 16360,
+      "endpointDifferentRGBA": 16359,
+      "meanEndpointDistance": 35.58562,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "local-160",
+      "n": 160,
+      "mode": "local",
+      "quality": "fast",
+      "active": 25168,
+      "locked": 432,
+      "endpointMoved": 14396,
+      "endpointDifferentRGBA": 14389,
+      "meanEndpointDistance": 1.638407,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "full-160",
+      "n": 160,
+      "mode": "full",
+      "quality": "fast",
+      "active": 25600,
+      "locked": 0,
+      "endpointMoved": 25578,
+      "endpointDifferentRGBA": 25578,
+      "meanEndpointDistance": 44.530375,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "local-256",
+      "n": 256,
+      "mode": "local",
+      "quality": "fast",
+      "active": 64428,
+      "locked": 1108,
+      "endpointMoved": 37765,
+      "endpointDifferentRGBA": 37716,
+      "meanEndpointDistance": 2.586627,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "full-256",
+      "n": 256,
+      "mode": "full",
+      "quality": "fast",
+      "active": 65536,
+      "locked": 0,
+      "endpointMoved": 65511,
+      "endpointDifferentRGBA": 65511,
+      "meanEndpointDistance": 71.484959,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "local-384",
+      "n": 384,
+      "mode": "local",
+      "quality": "fast",
+      "active": 144984,
+      "locked": 2472,
+      "endpointMoved": 86025,
+      "endpointDifferentRGBA": 84024,
+      "meanEndpointDistance": 3.827448,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "full-384",
+      "n": 384,
+      "mode": "full",
+      "quality": "fast",
+      "active": 147456,
+      "locked": 0,
+      "endpointMoved": 147422,
+      "endpointDifferentRGBA": 147381,
+      "meanEndpointDistance": 107.557333,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "preserve100",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 0,
+      "locked": 4096,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "preserve50",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 1324,
+      "endpointDifferentRGBA": 1324,
+      "meanEndpointDistance": 0.444577,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "prox0",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 3402,
+      "endpointDifferentRGBA": 3402,
+      "meanEndpointDistance": 23.391327,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "prox50",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 88,
+      "endpointDifferentRGBA": 88,
+      "meanEndpointDistance": 0.022698,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "identical",
+      "n": 64,
+      "mode": "local",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    },
+    {
+      "label": "same-full",
+      "n": 64,
+      "mode": "full",
+      "quality": "fast",
+      "active": 4096,
+      "locked": 0,
+      "endpointMoved": 0,
+      "endpointDifferentRGBA": 0,
+      "meanEndpointDistance": 0,
+      "styles": [
+        "emerge",
+        "flow",
+        "burst",
+        "line"
+      ],
+      "framesPerStyle": 8,
+      "framesVerified": 32
+    }
+  ],
+  "trace": {
+    "sourceID": 6502,
+    "sourceXY": [
+      102,
+      25
+    ],
+    "destinationID": 9072,
+    "destinationXY": [
+      112,
+      35
+    ],
+    "rgba": [
+      129,
+      87,
+      7,
+      255
+    ]
+  },
+  "result": "PASS"
+}

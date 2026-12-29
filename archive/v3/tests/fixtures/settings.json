@@ -1,0 +1,30 @@
+{
+  "n": 256,
+  "config": {
+    "proximity": 26,
+    "preserve": 0,
+    "detail": 85,
+    "shape": "auto",
+    "nailong": true,
+    "mode": "local",
+    "strokes": [],
+    "quality": "standard"
+  },
+  "strengths": {
+    "vivid": {
+      "proximity": 10,
+      "detail": 95,
+      "preserve": 0
+    },
+    "natural": {
+      "proximity": 26,
+      "detail": 85,
+      "preserve": 0
+    },
+    "faint": {
+      "proximity": 38,
+      "detail": 75,
+      "preserve": 0
+    }
+  }
+}
